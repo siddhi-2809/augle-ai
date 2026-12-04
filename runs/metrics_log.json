@@ -1,0 +1,121 @@
+{
+  "config": {
+    "model": "CustomCircuitCNN",
+    "trainable_params": 1250821,
+    "device": "cpu",
+    "img_size": 128,
+    "batch_size": 16,
+    "epochs_requested": 5,
+    "initial_lr": 0.001,
+    "bbox_weight": 5.0,
+    "patience": 3,
+    "seed": 42,
+    "train_samples": 120,
+    "val_samples": 30
+  },
+  "summary": {
+    "best_epoch": 2,
+    "best_val_loss": 0.63751,
+    "epochs_completed": 5,
+    "stopped_early": true,
+    "checkpoint_path": "runs\\best_model.pt",
+    "tensorboard_dir": "runs\\tb"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "lr": 0.001,
+      "duration_sec": 10.41,
+      "train": {
+        "loss": 0.82616,
+        "presence_loss": 0.7115,
+        "bbox_loss": 0.02293,
+        "presence_acc": 0.5833,
+        "mean_iou": 0.4807
+      },
+      "val": {
+        "loss": 0.71686,
+        "presence_loss": 0.62346,
+        "bbox_loss": 0.01868,
+        "presence_acc": 0.6667,
+        "mean_iou": 0.4829
+      }
+    },
+    {
+      "epoch": 2,
+      "lr": 0.000914,
+      "duration_sec": 9.71,
+      "train": {
+        "loss": 0.67301,
+        "presence_loss": 0.60789,
+        "bbox_loss": 0.01303,
+        "presence_acc": 0.725,
+        "mean_iou": 0.6285
+      },
+      "val": {
+        "loss": 0.63751,
+        "presence_loss": 0.56509,
+        "bbox_loss": 0.01448,
+        "presence_acc": 0.7,
+        "mean_iou": 0.6101
+      }
+    },
+    {
+      "epoch": 3,
+      "lr": 0.000689,
+      "duration_sec": 9.97,
+      "train": {
+        "loss": 0.58604,
+        "presence_loss": 0.5275,
+        "bbox_loss": 0.01171,
+        "presence_acc": 0.7583,
+        "mean_iou": 0.6567
+      },
+      "val": {
+        "loss": 0.65343,
+        "presence_loss": 0.57459,
+        "bbox_loss": 0.01577,
+        "presence_acc": 0.7667,
+        "mean_iou": 0.6039
+      }
+    },
+    {
+      "epoch": 4,
+      "lr": 0.000411,
+      "duration_sec": 10.57,
+      "train": {
+        "loss": 0.57312,
+        "presence_loss": 0.51972,
+        "bbox_loss": 0.01068,
+        "presence_acc": 0.7583,
+        "mean_iou": 0.6736
+      },
+      "val": {
+        "loss": 0.68846,
+        "presence_loss": 0.61161,
+        "bbox_loss": 0.01537,
+        "presence_acc": 0.6667,
+        "mean_iou": 0.6259
+      }
+    },
+    {
+      "epoch": 5,
+      "lr": 0.000186,
+      "duration_sec": 10.71,
+      "train": {
+        "loss": 0.54522,
+        "presence_loss": 0.49662,
+        "bbox_loss": 0.00972,
+        "presence_acc": 0.7833,
+        "mean_iou": 0.6533
+      },
+      "val": {
+        "loss": 0.63996,
+        "presence_loss": 0.56914,
+        "bbox_loss": 0.01416,
+        "presence_acc": 0.7,
+        "mean_iou": 0.6422
+      }
+    }
+  ]
+}

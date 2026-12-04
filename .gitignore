@@ -1,0 +1,17 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs & temporary files
+debug.log
+*.log
+
+# Downloaded model weights & training artifacts
+*.pt
+*.ts
+runs/tb/
+
+# Scraped raw images (large binary files)
+data/raw_images/

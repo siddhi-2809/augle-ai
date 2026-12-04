@@ -1,0 +1,10 @@
+clip @ https://github.com/ultralytics/CLIP/archive/refs/heads/main.zip#sha256=23eba4598a4af7aead8e473591c43a1b04022fb2e5a7af13442cf3b23d8a7a2f
+numpy==2.5.5
+opencv-python==5.1.0.95
+pillow==13.0.0
+playwright==1.65.3
+requests==2.34.2
+tensorboard==2.22.0
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.226
